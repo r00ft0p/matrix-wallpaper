@@ -1,0 +1,7 @@
+# Local build outputs & user settings
+MatrixWallpaper.exe
+dist/
+config.ini
+*.pdb
+*.log
+*.tmp
